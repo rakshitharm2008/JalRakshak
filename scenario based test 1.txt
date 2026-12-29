@@ -1,0 +1,28 @@
+#include <stdio.h>
+
+int main()
+{
+    int age;
+
+    printf("Enter your age: ");
+    scanf("%d", &age);
+
+    if (age < 0)
+    {
+        printf("Invalid age");
+    }
+    else if (age < 13)
+    {
+        printf("Content Rating: All Ages");
+    }
+    else if (age < 18)
+    {
+        printf("Content Rating: Teens (13+)");
+    }
+    else
+    {
+        printf("Content Rating: Mature Audiences (18+)");
+    }
+
+    return 0;
+}
