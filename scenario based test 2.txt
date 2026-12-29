@@ -1,0 +1,35 @@
+#include <stdio.h>
+
+int main()
+{
+    int seats[3][4] = {
+        {0, 1, 0, 1},
+        {1, 0, 0, 1},
+        {0, 1, 1, 0}
+    };
+
+    int row, seat;
+
+    printf("MINI THEATRE SEAT BOOKING\n");
+
+    printf("\nEnter row number (1-3): ");
+    scanf("%d", &row);
+
+    printf("Enter seat number (1-4): ");
+    scanf("%d", &seat);
+
+    if (row < 1 || row > 3 || seat < 1 || seat > 4)
+    {
+        printf("Invalid seat selection");
+    }
+    else if (seats[row - 1][seat - 1] == 0)
+    {
+        printf("Seat is AVAILABLE");
+    }
+    else
+    {
+        printf("Seat is ALREADY BOOKED");
+    }
+
+    return 0;
+}
